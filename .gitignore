@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+reference_runs/*/workdir/
+*.db
+*.pkl
+tickets.json
+agent_code_*.py
+.ipynb_checkpoints/
