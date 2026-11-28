@@ -16,7 +16,7 @@ Built to the learner agenda *C9-W2-S2 · Agent Design Patterns and Governance* (
 | 06 | [`06_permissioning_and_validation.ipynb`](notebooks/06_permissioning_and_validation.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/baluragala/agent-design-patterns-and-governance/blob/main/notebooks/06_permissioning_and_validation.ipynb) | Permissioning & validation (demo + guided practice) | 25 min |
 | — | slides | Wrap-up: conclusions, checklist, readings, Q&A | 10 min |
 
-- **Slides:** open [`slides/index.html`](slides/index.html) in a browser (or via GitHub Pages once enabled). Press `F` for fullscreen, `S` for speaker notes, `O` for overview.
+- **Slides:** ▶️ **[present online](https://baluragala.github.io/agent-design-patterns-and-governance/slides/)** (or open [`slides/index.html`](slides/index.html) locally). Press `F` for fullscreen, `S` for speaker notes, `O` for overview.
 - **Instructor guide:** [`teaching/instructor_guide.md`](teaching/instructor_guide.md) covers run of show, expected outputs, troubleshooting and discussion prompts.
 - **Executed reference copies:** `reference_runs/openai/` and `reference_runs/gemini/` hold real outputs, for offline walkthroughs.
 
